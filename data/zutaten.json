@@ -1,0 +1,5681 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "brot": "",
+   "mz": "Äpfel (Braeburn)",
+   "marke": "",
+   "id": "apfel-(braeburn)",
+   "name": "Apfel (Braeburn)",
+   "m": "braeburn",
+   "kcal": 54,
+   "p": 0.3,
+   "kh": 11.4,
+   "f": 0.6,
+   "ml": null,
+   "u": {
+    "stueck": 150
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "Äpfel (Wellant)",
+   "marke": "",
+   "id": "apfel-(wieland)",
+   "name": "Apfel (Wellant)",
+   "m": "wieland|wellant|^apfel\\ \\(wellant\\)$",
+   "kcal": 69,
+   "p": 0.3,
+   "kh": 14,
+   "f": 0.4,
+   "ml": null,
+   "u": {
+    "stueck": 150
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "nudel",
+   "name": "Nudel",
+   "m": "^(mie-)?nudeln|^tonnarelli|^kurze pasta|^suppennudeln|^spaghetti|^penne",
+   "kcal": 355,
+   "p": 12,
+   "kh": 72,
+   "f": 1.5,
+   "ml": null,
+   "u": {
+    "stueck": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "reisnudel",
+   "name": "Reisnudel",
+   "m": "^(breite )?reisnudeln|^reisnudeln oder",
+   "kcal": 350,
+   "p": 6,
+   "kh": 80,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "stueck": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "glasnudel",
+   "name": "Glasnudel",
+   "m": "^glasnudeln",
+   "kcal": 350,
+   "p": 0.2,
+   "kh": 86,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rum",
+   "name": "Rum",
+   "m": "^rum$|^brauner rum|^rum\\b",
+   "kcal": 230,
+   "p": 0,
+   "kh": 0,
+   "f": 0,
+   "ml": 0.95,
+   "u": {
+    "el": 15,
+    "tl": 5,
+    "stueck": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "weinbrand",
+   "name": "Weinbrand",
+   "m": "^cognac|^weinbrand|^whisky|^kirschwasser|^obstler",
+   "kcal": 235,
+   "p": 0,
+   "kh": 0,
+   "f": 0,
+   "ml": 0.95,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "likör",
+   "name": "Likör",
+   "m": "likoer|^curacao|^essloeffel curacao|^amaretto",
+   "kcal": 300,
+   "p": 0,
+   "kh": 30,
+   "f": 0,
+   "ml": 1.1,
+   "u": {
+    "el": 15,
+    "tl": 5,
+    "stueck": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "portwein--sherry",
+   "name": "Portwein / Sherry",
+   "m": "^portwein|^sherry$|^madeira|^portwein oder sherry",
+   "kcal": 140,
+   "p": 0,
+   "kh": 12,
+   "f": 0,
+   "ml": 1.0,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rotkohl",
+   "name": "Rotkohl",
+   "m": "^rotkohl",
+   "kcal": 27,
+   "p": 1.5,
+   "kh": 4.5,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 1000
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "weißkohl",
+   "name": "Weißkohl",
+   "m": "^weisskohl",
+   "kcal": 25,
+   "p": 1.3,
+   "kh": 4.2,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 1000
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "wirsing",
+   "name": "Wirsing(frisch)",
+   "m": "wirsing|^wirsing\\(frisch\\)$",
+   "kcal": 57,
+   "p": 5,
+   "kh": 5.3,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "stueck": 800,
+    "blatt": 25
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "spitzkohl",
+   "name": "Spitzkohl",
+   "m": "^spitzkohl|^kleiner kopf spitzkohl",
+   "kcal": 25,
+   "p": 1.5,
+   "kh": 3.5,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 700
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "chinakohl",
+   "name": "Chinakohl",
+   "m": "^chinakohl",
+   "kcal": 12,
+   "p": 1.2,
+   "kh": 1.2,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 800
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Rosenkohl",
+   "marke": "",
+   "id": "rosenkohl",
+   "name": "Rosenkohl",
+   "m": "^rosenkohl",
+   "kcal": 36,
+   "p": 4.5,
+   "kh": 3,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "handvoll": 80
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Steckrüben",
+   "marke": "",
+   "id": "steckrübe",
+   "name": "Steckrübe",
+   "m": "^steckrueben",
+   "kcal": 28,
+   "p": 1.1,
+   "kh": 5.5,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 600
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Aprikosen",
+   "marke": "",
+   "id": "aprikose",
+   "name": "Aprikose",
+   "m": "^aprikose|^doerr-aprikosen",
+   "kcal": 43,
+   "p": 0.9,
+   "kh": 9,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 45,
+    "el": 15,
+    "dose": 480
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Pfirsiche",
+   "marke": "",
+   "id": "pfirsich",
+   "name": "Pfirsich",
+   "m": "^pfirsich|^pfirsichsaft",
+   "kcal": 40,
+   "p": 0.9,
+   "kh": 8.9,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 150,
+    "dose": 480
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Pflaumen",
+   "marke": "",
+   "id": "pflaume",
+   "name": "Pflaume",
+   "m": "^pflaume|^mirabelle",
+   "kcal": 46,
+   "p": 0.6,
+   "kh": 10,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 40
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Birnen",
+   "marke": "",
+   "id": "birne",
+   "name": "Birne",
+   "m": "^birne|^kleine birne",
+   "kcal": 55,
+   "p": 0.4,
+   "kh": 12,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "stueck": 170
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Blaubeeren",
+   "marke": "",
+   "id": "blaubeere",
+   "name": "Blaubeere",
+   "m": "^blaubeer|^heidelbeer",
+   "kcal": 42,
+   "p": 0.6,
+   "kh": 7.4,
+   "f": 0.6,
+   "ml": null,
+   "u": {
+    "handvoll": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Brombeeren",
+   "marke": "",
+   "id": "brombeere",
+   "name": "Brombeere",
+   "m": "^brombeer",
+   "kcal": 43,
+   "p": 1.2,
+   "kh": 5,
+   "f": 1,
+   "ml": null,
+   "u": {
+    "handvoll": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Johannisbeeren",
+   "marke": "",
+   "id": "johannisbeere",
+   "name": "Johannisbeere",
+   "m": "^johannisbeer",
+   "kcal": 37,
+   "p": 1.1,
+   "kh": 7.3,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "handvoll": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Sauerkirschen",
+   "marke": "",
+   "id": "sauerkirsche",
+   "name": "Sauerkirsche",
+   "m": "^sauerkirsche|^glas sauerkirschen|^las sauerkirschen",
+   "kcal": 50,
+   "p": 1,
+   "kh": 10,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "glas": 350,
+    "handvoll": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "cranberry-(getrocknet)",
+   "name": "Cranberry (getrocknet)",
+   "m": "^cranberr",
+   "kcal": 330,
+   "p": 0.2,
+   "kh": 82,
+   "f": 1.4,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "handvoll": 40
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "K-Classic",
+   "id": "beeren-(gemischt)",
+   "name": "Beeren (gemischt) TK",
+   "m": "^beeren|^tk-beeren|^gefrorene fruechte|^beeren\\ \\(gemischt\\)\\ tk$",
+   "kcal": 45,
+   "p": 1,
+   "kh": 6.5,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "handvoll": 60
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "hähnchen",
+   "name": "Hähnchen",
+   "m": "^haehnchen$|^huehnchen$|^haehnchen\\b|^huehnchenbrust",
+   "kcal": 120,
+   "p": 22,
+   "kh": 0,
+   "f": 3,
+   "ml": null,
+   "u": {
+    "stueck": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Suppenhühner",
+   "marke": "",
+   "id": "suppenhuhn",
+   "name": "Suppenhuhn",
+   "m": "suppenhuhn",
+   "kcal": 190,
+   "p": 18,
+   "kh": 0,
+   "f": 13,
+   "ml": null,
+   "u": {
+    "stueck": 1500
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "putenfleisch",
+   "name": "Putenfleisch",
+   "m": "^puten",
+   "kcal": 105,
+   "p": 24,
+   "kh": 0,
+   "f": 1,
+   "ml": null,
+   "u": {
+    "stueck": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Enten",
+   "marke": "",
+   "id": "ente",
+   "name": "Ente",
+   "m": "^entenbrueste|^ente",
+   "kcal": 230,
+   "p": 19,
+   "kh": 0,
+   "f": 17,
+   "ml": null,
+   "u": {
+    "stueck": 300
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Gänse",
+   "marke": "",
+   "id": "gans",
+   "name": "Gans",
+   "m": "^gans|^frische freiland-gans|^frische ausgeloeste|^gaenseklein",
+   "kcal": 320,
+   "p": 16,
+   "kh": 0,
+   "f": 29,
+   "ml": null,
+   "u": {
+    "stueck": 500
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "pollofino",
+   "name": "Pollofino",
+   "m": "^pollofino",
+   "kcal": 100,
+   "p": 20,
+   "kh": 2,
+   "f": 1,
+   "ml": null,
+   "u": {
+    "stueck": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kaffee",
+   "name": "Kaffee",
+   "m": "espresso|^kaffee|^starker kalter",
+   "kcal": 2,
+   "p": 0.2,
+   "kh": 0.3,
+   "f": 0,
+   "ml": 1.0,
+   "u": {
+    "el": 15,
+    "tl": 2,
+    "tasse": 150,
+    "stueck": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "erdnussmus",
+   "name": "Erdnussmus",
+   "m": "erdnussmus|erdnussbutter|^cremiges erdnussmus|^stueckiges erdnussmus",
+   "kcal": 600,
+   "p": 25,
+   "kh": 10,
+   "f": 52,
+   "ml": null,
+   "u": {
+    "el": 16,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Sonnenblumenkerne",
+   "marke": "",
+   "id": "sonnenblumenkern",
+   "name": "Sonnenblumenkern",
+   "m": "sonnenblumenkerne",
+   "kcal": 584,
+   "p": 21,
+   "kh": 20,
+   "f": 51,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "handvoll": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Kürbiskerne",
+   "marke": "",
+   "id": "kürbiskern",
+   "name": "Kürbiskern",
+   "m": "kuerbiskerne",
+   "kcal": 560,
+   "p": 30,
+   "kh": 5,
+   "f": 46,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "handvoll": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Pinienkerne",
+   "marke": "",
+   "id": "pinienkern",
+   "name": "Pinienkern",
+   "m": "^pinienkerne",
+   "kcal": 673,
+   "p": 14,
+   "kh": 13,
+   "f": 68,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "handvoll": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Pistazien",
+   "marke": "",
+   "id": "pistazie",
+   "name": "Pistazie",
+   "m": "^pistazie|^handvoll pistazie",
+   "kcal": 560,
+   "p": 20,
+   "kh": 17,
+   "f": 45,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "handvoll": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Pekannüsse",
+   "marke": "",
+   "id": "pekannuss",
+   "name": "Pekannuss",
+   "m": "^pekannuesse",
+   "kcal": 690,
+   "p": 9,
+   "kh": 14,
+   "f": 72,
+   "ml": null,
+   "u": {
+    "el": 8,
+    "handvoll": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sesam",
+   "name": "Sesam",
+   "m": "^sesam(?!oel)|sesamsamen|^schwarzer sesam|^handvoll sesam|^sesam$",
+   "kcal": 573,
+   "p": 18,
+   "kh": 10,
+   "f": 50,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "mohn",
+   "name": "Mohn",
+   "m": "^mohn|^blaumohn|^dampfmohn",
+   "kcal": 480,
+   "p": 18,
+   "kh": 4,
+   "f": 42,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "gnocchi",
+   "name": "Gnocchi",
+   "m": "^gnocchi",
+   "kcal": 150,
+   "p": 3.5,
+   "kh": 30,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "stueck": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "reis",
+   "name": "Reis",
+   "m": "^reis$|^basmati|^langkornreis|^milchreis|^risottoreis|^10-minuten|^reis\\b",
+   "kcal": 350,
+   "p": 7,
+   "kh": 77,
+   "f": 0.6,
+   "ml": null,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "couscous",
+   "name": "Couscous",
+   "m": "^couscous",
+   "kcal": 360,
+   "p": 12,
+   "kh": 73,
+   "f": 1.8,
+   "ml": null,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "bulgur",
+   "name": "Bulgur",
+   "m": "bulgur",
+   "kcal": 340,
+   "p": 11,
+   "kh": 70,
+   "f": 1.5,
+   "ml": null,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "fleischbrühe",
+   "name": "Fleischbrühe",
+   "m": "bruehe|^gefluegelfond|^huehnerfond|^huehner- oder|^rinder- oder|^demi glace|^suppenwuerfel|^kraeftige|^fond|^huehner- oder fischfond",
+   "kcal": 5,
+   "p": 0.6,
+   "kh": 0.5,
+   "f": 0.1,
+   "ml": 1.0,
+   "u": {
+    "el": 15,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "feta",
+   "name": "Feta",
+   "m": "^feta|^light feta|^schafskaese",
+   "kcal": 270,
+   "p": 17,
+   "kh": 1,
+   "f": 22,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "stueck": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "hartkäse",
+   "name": "Hartkäse",
+   "m": "^hartkaese|^bergkaese|^pinzgauer|^kaese$|^kaesewuerfel|^light gouda|^gouda|^emmentaler|^kaese\\b",
+   "kcal": 370,
+   "p": 26,
+   "kh": 0.5,
+   "f": 29,
+   "ml": null,
+   "u": {
+    "el": 8,
+    "stueck": 30,
+    "scheibe": 25
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "cheddar",
+   "name": "Cheddar",
+   "m": "cheddar",
+   "kcal": 410,
+   "p": 25,
+   "kh": 0.5,
+   "f": 34,
+   "ml": null,
+   "u": {
+    "el": 8,
+    "scheibe": 25
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "harzer-käse",
+   "name": "Harzer Käse",
+   "m": "^harzer",
+   "kcal": 130,
+   "p": 30,
+   "kh": 0.5,
+   "f": 0.7,
+   "ml": null,
+   "u": {
+    "stueck": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "pecorino",
+   "name": "Pecorino",
+   "m": "^pecorino",
+   "kcal": 390,
+   "p": 28,
+   "kh": 0,
+   "f": 30,
+   "ml": null,
+   "u": {
+    "el": 8,
+    "stueck": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "gorgonzola",
+   "name": "Gorgonzola",
+   "m": "^gorgonzola",
+   "kcal": 350,
+   "p": 19,
+   "kh": 0,
+   "f": 31,
+   "ml": null,
+   "u": {
+    "el": 15,
+    "stueck": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "schmelzkäse",
+   "name": "Schmelzkäse",
+   "m": "^schmelzkaese",
+   "kcal": 250,
+   "p": 10,
+   "kh": 6,
+   "f": 20,
+   "ml": null,
+   "u": {
+    "el": 20,
+    "stueck": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "ricotta",
+   "name": "Ricotta",
+   "m": "^ricotta",
+   "kcal": 160,
+   "p": 9,
+   "kh": 3,
+   "f": 12,
+   "ml": null,
+   "u": {
+    "el": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "gochujang",
+   "name": "Gochujang",
+   "m": "^gochujang",
+   "kcal": 200,
+   "p": 5,
+   "kh": 40,
+   "f": 2,
+   "ml": null,
+   "u": {
+    "el": 18,
+    "tl": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sriracha",
+   "name": "Sriracha",
+   "m": "^sriracha|^bis 2 el sriracha",
+   "kcal": 95,
+   "p": 2,
+   "kh": 19,
+   "f": 1,
+   "ml": null,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sambal-oelek",
+   "name": "Sambal Olek",
+   "m": "^sambal|^sambal\\ olek$",
+   "kcal": 43,
+   "p": 1.9,
+   "kh": 3.1,
+   "f": 1.4,
+   "ml": null,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "harissa",
+   "name": "Harissa",
+   "m": "^harissa|^rosen-harissa",
+   "kcal": 100,
+   "p": 3,
+   "kh": 10,
+   "f": 5,
+   "ml": null,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "ketchup",
+   "name": "Ketchup",
+   "m": "ketchup",
+   "kcal": 100,
+   "p": 1.5,
+   "kh": 23,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "el": 17,
+    "tl": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "tabasco",
+   "name": "Tabasco",
+   "m": "^tabasco",
+   "kcal": 12,
+   "p": 0.5,
+   "kh": 1,
+   "f": 0.4,
+   "ml": null,
+   "u": {
+    "tl": 5,
+    "spritzer": 0.3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "worcestersauce",
+   "name": "Worcestersauce",
+   "m": "^worcester",
+   "kcal": 80,
+   "p": 1,
+   "kh": 19,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "el": 17,
+    "tl": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "fischsauce",
+   "name": "Fischsauce",
+   "m": "^fischsauce",
+   "kcal": 35,
+   "p": 5,
+   "kh": 3,
+   "f": 0,
+   "ml": 1.2,
+   "u": {
+    "el": 18,
+    "tl": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "austernsauce",
+   "name": "Austernsauce",
+   "m": "^austern|^schwarze-bohnen",
+   "kcal": 50,
+   "p": 1.5,
+   "kh": 10,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "el": 18,
+    "tl": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "meerrettich",
+   "name": "Meerrettich",
+   "m": "^meerrettich",
+   "kcal": 60,
+   "p": 3,
+   "kh": 11,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "thai-currypaste",
+   "name": "Thai-Currypaste",
+   "m": "^thai-currypaste|^currypaste",
+   "kcal": 120,
+   "p": 3,
+   "kh": 15,
+   "f": 5,
+   "ml": null,
+   "u": {
+    "el": 18,
+    "tl": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "trüffelpaste",
+   "name": "Trüffelpaste",
+   "m": "^trueffelpaste|^condimento",
+   "kcal": 150,
+   "p": 3,
+   "kh": 10,
+   "f": 10,
+   "ml": null,
+   "u": {
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "orangensaft",
+   "name": "Orangensaft",
+   "m": "orangensaft|^saft von.*orange",
+   "kcal": 45,
+   "p": 0.7,
+   "kh": 9,
+   "f": 0.2,
+   "ml": 1.04,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "fruchtsaft",
+   "name": "Fruchtsaft",
+   "m": "^(naturtruebe|maracuja|schwarzer johannisbeer|multivitamin|fruchtsaft|kirschsaft)|nektar",
+   "kcal": 50,
+   "p": 0.4,
+   "kh": 11.5,
+   "f": 0.1,
+   "ml": 1.04,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rote-bete-saft",
+   "name": "Rote-Bete-Saft",
+   "m": "^rote-bete-saft",
+   "kcal": 40,
+   "p": 1,
+   "kh": 8,
+   "f": 0.1,
+   "ml": 1.04,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "holunderblütensirup",
+   "name": "Holunderblütensirup",
+   "m": "^holunderbluetensirup",
+   "kcal": 270,
+   "p": 0,
+   "kh": 67,
+   "f": 0,
+   "ml": 1.3,
+   "u": {
+    "el": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Löffelbiskuits",
+   "marke": "",
+   "id": "löffelbiskuit",
+   "name": "Löffelbiskuit",
+   "m": "loeffelbiskuit",
+   "kcal": 390,
+   "p": 9,
+   "kh": 76,
+   "f": 5,
+   "ml": null,
+   "u": {
+    "stueck": 8
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Butterkekse",
+   "marke": "",
+   "id": "butterkeks",
+   "name": "Butterkeks",
+   "m": "^butterkeks|^hafer-cookies",
+   "kcal": 450,
+   "p": 7,
+   "kh": 72,
+   "f": 15,
+   "ml": null,
+   "u": {
+    "stueck": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Spekulatius",
+   "marke": "",
+   "id": "spekulatius",
+   "name": "Spekulatius",
+   "m": "^spekulatiuskeks",
+   "kcal": 470,
+   "p": 6,
+   "kh": 70,
+   "f": 18,
+   "ml": null,
+   "u": {
+    "stueck": 8
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "amarettini--cantuccini",
+   "name": "Amarettini / Cantuccini",
+   "m": "^amarettini|^cantuccini|^vanillekipferl|^zimtsterne",
+   "kcal": 420,
+   "p": 8,
+   "kh": 65,
+   "f": 15,
+   "ml": null,
+   "u": {
+    "stueck": 8
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "cornflakes",
+   "name": "Cornflakes",
+   "m": "^cornflakes",
+   "kcal": 370,
+   "p": 7,
+   "kh": 84,
+   "f": 0.9,
+   "ml": null,
+   "u": {
+    "el": 8
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "nougat",
+   "name": "Nougat",
+   "m": "^nougat|^nougatmasse",
+   "kcal": 540,
+   "p": 5,
+   "kh": 57,
+   "f": 31,
+   "ml": null,
+   "u": {
+    "el": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "nuss-nougat-creme",
+   "name": "Nuss-Nougat-Creme",
+   "m": "^nussnugatcreme|^nutella",
+   "kcal": 540,
+   "p": 6,
+   "kh": 57,
+   "f": 31,
+   "ml": null,
+   "u": {
+    "el": 20,
+    "tl": 7
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "vanilleeis",
+   "name": "Vanilleeis",
+   "m": "^vanilleeis",
+   "kcal": 200,
+   "p": 3.5,
+   "kh": 24,
+   "f": 10,
+   "ml": null,
+   "u": {
+    "kugeln": 50,
+    "el": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sojajoghurt",
+   "name": "Sojajoghurt",
+   "m": "^sojajoghurt",
+   "kcal": 50,
+   "p": 4,
+   "kh": 2.5,
+   "f": 2.5,
+   "ml": null,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "Topfen",
+   "id": "sahnequark",
+   "name": "Quark 40%",
+   "m": "^sahnequark|^topfen|^quark\\ 40%$",
+   "kcal": 125,
+   "p": 10,
+   "kh": 3.5,
+   "f": 8,
+   "ml": null,
+   "u": {
+    "el": 20
+   },
+   "status": "vorschlag",
+   "ok": false
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kokosdrink",
+   "name": "Kokosdrink",
+   "m": "^kokosdrink",
+   "kcal": 20,
+   "p": 0.2,
+   "kh": 2,
+   "f": 1.2,
+   "ml": 1.0,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "mandeldrink",
+   "name": "Mandeldrink",
+   "m": "^mandeldrink|^mandelmilch|^ungesuesste mandelmilch|^bis 2 el mandelmilch|^pflanzliche milch|^pflanzenmilch",
+   "kcal": 24,
+   "p": 0.5,
+   "kh": 2.5,
+   "f": 1.1,
+   "ml": 1.0,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sojadrink",
+   "name": "Sojadrink",
+   "m": "^sojadrink|^sojamilch",
+   "kcal": 40,
+   "p": 3.3,
+   "kh": 2.5,
+   "f": 2,
+   "ml": 1.03,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "apfelmark",
+   "name": "Apfelmark",
+   "m": "^apfelmark",
+   "kcal": 50,
+   "p": 0.3,
+   "kh": 11.5,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "el": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "erythrit",
+   "name": "Erythrit",
+   "m": "^erythrit|^xucker|^salakis|^birkenzucker",
+   "kcal": 0,
+   "p": 0,
+   "kh": 100,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "el": 12,
+    "tl": 4
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Feigen (getrocknet)",
+   "marke": "",
+   "id": "feige-(getrocknet)",
+   "name": "Feige (getrocknet)",
+   "m": "^getrocknete feigen",
+   "kcal": 250,
+   "p": 3.3,
+   "kh": 58,
+   "f": 1.3,
+   "ml": null,
+   "u": {
+    "stueck": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Esskastanien",
+   "marke": "",
+   "id": "esskastanie",
+   "name": "Esskastanie",
+   "m": "^esskastanien|^maronen",
+   "kcal": 190,
+   "p": 3,
+   "kh": 40,
+   "f": 2,
+   "ml": null,
+   "u": {
+    "stueck": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "zitronat--orangeat",
+   "name": "Zitronat / Orangeat",
+   "m": "zitronat|orangeat",
+   "kcal": 270,
+   "p": 0.5,
+   "kh": 68,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "apfelchips",
+   "name": "Apfelchips",
+   "m": "^apfelchips",
+   "kcal": 350,
+   "p": 2,
+   "kh": 80,
+   "f": 1,
+   "ml": null,
+   "u": {
+    "handvoll": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sekt--apfelwein",
+   "name": "Sekt / Apfelwein",
+   "m": "^sekt|^apfelwein|^riesling|^weisswein oder sekt|^schuss weisswein",
+   "kcal": 60,
+   "p": 0.1,
+   "kh": 2,
+   "f": 0,
+   "ml": 1.0,
+   "u": {
+    "el": 15,
+    "stueck": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Zucchini",
+   "marke": "",
+   "id": "zucchini",
+   "name": "Zucchini",
+   "m": "^zucchini",
+   "kcal": 19,
+   "p": 2,
+   "kh": 2,
+   "f": 0.4,
+   "ml": null,
+   "u": {
+    "stueck": 250
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Auberginen",
+   "marke": "",
+   "id": "aubergine",
+   "name": "Aubergine",
+   "m": "aubergine",
+   "kcal": 24,
+   "p": 1.2,
+   "kh": 2.5,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "stueck": 300
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Grüne Bohnen",
+   "marke": "",
+   "id": "grüne-bohne",
+   "name": "Grüne Bohne",
+   "m": "^gruene bohnen",
+   "kcal": 31,
+   "p": 2.4,
+   "kh": 4,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "handvoll": 60
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kürbis",
+   "name": "Kürbis",
+   "m": "^kuerbis(?!kernoel)|^hokkaido|^hokkaido-kuerbis",
+   "kcal": 30,
+   "p": 1.1,
+   "kh": 4.6,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 900
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Radieschen",
+   "marke": "",
+   "id": "radieschen",
+   "name": "Radieschen",
+   "m": "^radieschen",
+   "kcal": 15,
+   "p": 1,
+   "kh": 2,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 15,
+    "bund": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rettich",
+   "name": "Rettich",
+   "m": "^rettich",
+   "kcal": 14,
+   "p": 1,
+   "kh": 2,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 300
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kopfsalat",
+   "name": "Kopfsalat",
+   "m": "^kopfsalat|^gemischte salat|^salatblaetter",
+   "kcal": 14,
+   "p": 1.3,
+   "kh": 1.1,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 250,
+    "handvoll": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "spargel",
+   "name": "Spargel",
+   "m": "spargel",
+   "kcal": 18,
+   "p": 1.9,
+   "kh": 2,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "bund": 500,
+    "stueck": 25
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "mungobohnensprosse",
+   "name": "Mungobohnensprosse",
+   "m": "^mungobohnen",
+   "kcal": 30,
+   "p": 3,
+   "kh": 4,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "handvoll": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "gemüsemais",
+   "name": "Gemüsemais",
+   "m": "^gemuesemais|^mais(?!staerke)",
+   "kcal": 90,
+   "p": 3.3,
+   "kh": 15,
+   "f": 1.2,
+   "ml": null,
+   "u": {
+    "dose": 285,
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Shiitake",
+   "marke": "",
+   "id": "shiitake",
+   "name": "Shiitake",
+   "m": "^shiitake",
+   "kcal": 34,
+   "p": 2.2,
+   "kh": 6.8,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "stueck": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Avocados",
+   "marke": "",
+   "id": "avocado",
+   "name": "Avocado, Hass",
+   "m": "^avocado|^avocado,\\ hass$",
+   "kcal": 233,
+   "p": 1.9,
+   "kh": 0.4,
+   "f": 23.5,
+   "ml": null,
+   "u": {
+    "stueck": 150,
+    "tl": 5
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "tomate-(getrocknet)",
+   "name": "Tomate (getrocknet)",
+   "m": "^getrocknete tomaten",
+   "kcal": 250,
+   "p": 14,
+   "kh": 35,
+   "f": 3,
+   "ml": null,
+   "u": {
+    "stueck": 6,
+    "el": 8
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "röstzwiebel",
+   "name": "Röstzwiebel",
+   "m": "^roestzwiebeln",
+   "kcal": 570,
+   "p": 6,
+   "kh": 38,
+   "f": 43,
+   "ml": null,
+   "u": {
+    "el": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Zitronengras",
+   "marke": "",
+   "id": "zitronengras",
+   "name": "Zitronengras",
+   "m": "^zitronengras",
+   "kcal": 99,
+   "p": 1.8,
+   "kh": 25,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "stueck": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Gewürzgurken",
+   "marke": "",
+   "id": "gewürzgurke",
+   "name": "Gewürzgurke",
+   "m": "^gewuerzgurken|^cornichons",
+   "kcal": 15,
+   "p": 0.5,
+   "kh": 2.5,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Oliven",
+   "marke": "",
+   "id": "olive",
+   "name": "Olive",
+   "m": "^(gruene |schwarze |entsteinte )?oliven$|^gruene oliven",
+   "kcal": 145,
+   "p": 1,
+   "kh": 4,
+   "f": 14,
+   "ml": null,
+   "u": {
+    "stueck": 4,
+    "handvoll": 40
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rosmarin",
+   "name": "Rosmarin",
+   "m": "^rosmarin|^zweige rosmarin|^getrockneter rosmarin|^rosmarinnadeln",
+   "kcal": 131,
+   "p": 3.3,
+   "kh": 20,
+   "f": 5.9,
+   "ml": null,
+   "u": {
+    "zweig": 2,
+    "el": 3,
+    "tl": 1,
+    "stueck": 3,
+    "prise": 0.2
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "basilikum",
+   "name": "Basilikum (frisch)",
+   "m": "^basilikum|^handvoll frische thaibasilikum|^basilikum\\ \\(frisch\\)$",
+   "kcal": 41,
+   "p": 3.1,
+   "kh": 5.1,
+   "f": 0.8,
+   "ml": null,
+   "u": {
+    "bund": 30,
+    "el": 3,
+    "handvoll": 10,
+    "stueck": 2
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "estragon",
+   "name": "Estragon",
+   "m": "^estragon",
+   "kcal": 295,
+   "p": 23,
+   "kh": 50,
+   "f": 7,
+   "ml": null,
+   "u": {
+    "zweig": 1,
+    "tl": 1
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "liebstöckel",
+   "name": "Liebstöckel",
+   "m": "^liebstoeckel|^bund beifuss|^beifuss|^salatkraeuter|^wildkraeuter|^kraeuter|^zitronenmelisse",
+   "kcal": 45,
+   "p": 3.5,
+   "kh": 5,
+   "f": 0.7,
+   "ml": null,
+   "u": {
+    "bund": 30,
+    "zweig": 2,
+    "stiel": 1,
+    "el": 3,
+    "tl": 1,
+    "handvoll": 10,
+    "stueck": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kümmel",
+   "name": "Kümmel",
+   "m": "^kuemmel|^braune senfsamen|^fenchelsaat|^rosmarinsaat|^cuminsamen|^gehackte cuminsamen",
+   "kcal": 333,
+   "p": 18,
+   "kh": 50,
+   "f": 15,
+   "ml": null,
+   "u": {
+    "tl": 3,
+    "el": 8
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kurkuma",
+   "name": "Kurkuma",
+   "m": "kurkuma",
+   "kcal": 354,
+   "p": 8,
+   "kh": 65,
+   "f": 10,
+   "ml": null,
+   "u": {
+    "tl": 3,
+    "el": 8,
+    "prise": 0.3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "garam-masala",
+   "name": "Garam Masala",
+   "m": "^garam masala|^ras el hanout|^harissa gewuerz|^spicy blossom|^kashmiri|^mittelscharfes|^sumach|^gemahlener|^rosenscharfes|^gemahlene kurkuma",
+   "kcal": 330,
+   "p": 12,
+   "kh": 50,
+   "f": 13,
+   "ml": null,
+   "u": {
+    "tl": 2.5,
+    "el": 7,
+    "prise": 0.3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sternanis",
+   "name": "Sternanis",
+   "m": "^sternanis|^tonkabohne",
+   "kcal": 337,
+   "p": 18,
+   "kh": 50,
+   "f": 16,
+   "ml": null,
+   "u": {
+    "stueck": 1
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "zitronenschale",
+   "name": "Zitronenschale",
+   "m": "^zitronenschale|^abrieb zitronenschale|^schale von|^unbehandelte|^bio-zitrone|^saft der bio",
+   "kcal": 47,
+   "p": 1.5,
+   "kh": 16,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "tl": 2,
+    "el": 6,
+    "stueck": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "lachs",
+   "name": "Lachs",
+   "m": "^lachs",
+   "kcal": 200,
+   "p": 20,
+   "kh": 0,
+   "f": 13,
+   "ml": null,
+   "u": {
+    "stueck": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "thunfisch",
+   "name": "Thunfisch",
+   "m": "^thunfisch",
+   "kcal": 130,
+   "p": 25,
+   "kh": 0,
+   "f": 3,
+   "ml": null,
+   "u": {
+    "dose": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sojamehl",
+   "name": "Sojamehl",
+   "m": "^sojamehl",
+   "kcal": 380,
+   "p": 38,
+   "kh": 22,
+   "f": 20,
+   "ml": null,
+   "u": {
+    "el": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rinderschulter",
+   "name": "Rinderschulter",
+   "m": "^rinderschulter|^rindfleisch$|^rindfleisch \\(schulter\\)|^gulasch",
+   "kcal": 150,
+   "p": 20.5,
+   "kh": 0,
+   "f": 7.5,
+   "ml": null,
+   "u": {
+    "stueck": 200,
+    "scheibe": 100
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rinderbrust",
+   "name": "Rinderbrust",
+   "m": "^rinderbrust|^suppenfleisch|^rinderabschnitte",
+   "kcal": 215,
+   "p": 19,
+   "kh": 0,
+   "f": 15,
+   "ml": null,
+   "u": {
+    "stueck": 200,
+    "scheibe": 100
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rinderkeule",
+   "name": "Rinderkeule",
+   "m": "^rinderkeule|^rouladenfleisch",
+   "kcal": 121,
+   "p": 21.5,
+   "kh": 0,
+   "f": 3.5,
+   "ml": null,
+   "u": {
+    "scheibe": 190,
+    "stueck": 190
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rinderfilet",
+   "name": "Rinderfilet",
+   "m": "^rinderfilet",
+   "kcal": 133,
+   "p": 21,
+   "kh": 0,
+   "f": 5,
+   "ml": null,
+   "u": {
+    "stueck": 200,
+    "scheibe": 100
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "tafelspitz",
+   "name": "Tafelspitz",
+   "m": "^tafelspitz$",
+   "kcal": 125,
+   "p": 21,
+   "kh": 0,
+   "f": 4.5,
+   "ml": null,
+   "u": {
+    "stueck": 200,
+    "scheibe": 100
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rinderbeinscheibe",
+   "name": "Rinderbeinscheibe",
+   "m": "^rinderbeinscheiben?",
+   "kcal": 130,
+   "p": 21,
+   "kh": 0,
+   "f": 5,
+   "ml": null,
+   "u": {
+    "stueck": 300,
+    "scheibe": 300
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "ochsenschwanz",
+   "name": "Ochsenschwanz",
+   "m": "^ochsenschwanz",
+   "kcal": 190,
+   "p": 18,
+   "kh": 0,
+   "f": 13,
+   "ml": null,
+   "u": {
+    "scheibe": 400,
+    "stueck": 400
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rinderknochen",
+   "name": "Rinderknochen",
+   "m": "^rinderknochen|^rinderbeinscheibe n|^suppenknochen|^einige suppenknochen|^fleischknochen|^knochen",
+   "kcal": 0,
+   "p": 0,
+   "kh": 0,
+   "f": 0,
+   "ml": null,
+   "u": {},
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kalbsknochen",
+   "name": "Kalbsknochen",
+   "m": "^kalbsknochen",
+   "kcal": 0,
+   "p": 0,
+   "kh": 0,
+   "f": 0,
+   "ml": null,
+   "u": {},
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "wildknochen",
+   "name": "Wildknochen",
+   "m": "^wildknochen",
+   "kcal": 0,
+   "p": 0,
+   "kh": 0,
+   "f": 0,
+   "ml": null,
+   "u": {},
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Linsen (rot)",
+   "marke": "",
+   "id": "linse-(rot)",
+   "name": "Linse (rot)",
+   "m": "^linse \\(rot\\)|^linsen$",
+   "kcal": 330,
+   "p": 24,
+   "kh": 50,
+   "f": 1.5,
+   "ml": null,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Linsen (gekocht)",
+   "marke": "",
+   "id": "linse-(gekocht)",
+   "name": "Linse (gekocht)",
+   "m": "^linse \\(gekocht\\)",
+   "kcal": 116,
+   "p": 9,
+   "kh": 20,
+   "f": 0.4,
+   "ml": null,
+   "u": {
+    "el": 20,
+    "dose": 240
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Kichererbsen (getrocknet)",
+   "marke": "",
+   "id": "kichererbse-(getrocknet)",
+   "name": "Kichererbse (getrocknet)",
+   "m": "^kichererbse \\(getrocknet\\)|^getrocknete kichererbsen|^trockene kichererbsen",
+   "kcal": 364,
+   "p": 19,
+   "kh": 46,
+   "f": 6,
+   "ml": null,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Kichererbsen (gekocht)",
+   "marke": "",
+   "id": "kichererbse-(gekocht)",
+   "name": "Kichererbse (gekocht)",
+   "m": "^kichererbse \\(gekocht\\)|^kichererbsen?$",
+   "kcal": 120,
+   "p": 7.5,
+   "kh": 16,
+   "f": 2.6,
+   "ml": null,
+   "u": {
+    "dose": 240,
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Kidneybohnen (gekocht)",
+   "marke": "",
+   "id": "kidneybohne-(gekocht)",
+   "name": "Kidneybohne (gekocht)",
+   "m": "^kidneybohnen?",
+   "kcal": 100,
+   "p": 7,
+   "kh": 14,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "dose": 240,
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Weiße Bohnen (gekocht)",
+   "marke": "",
+   "id": "weiße-bohne-(gekocht)",
+   "name": "Weiße Bohne (gekocht)",
+   "m": "^weisse bohnen?",
+   "kcal": 97,
+   "p": 6.5,
+   "kh": 14,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "dose": 240,
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Riesenbohnen (gekocht)",
+   "marke": "",
+   "id": "riesenbohne-(gekocht)",
+   "name": "Riesenbohne (gekocht)",
+   "m": "^weisse riesenbohnen?|^riesenbohnen?",
+   "kcal": 97,
+   "p": 6.5,
+   "kh": 14,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "dose": 240,
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "mandelmehl",
+   "name": "Mandelmehl",
+   "m": "^mandelmehl",
+   "kcal": 600,
+   "p": 25,
+   "kh": 10,
+   "f": 52,
+   "ml": null,
+   "u": {
+    "el": 8,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "glutenfreie-mehlmischung",
+   "name": "Glutenfreie Mehlmischung",
+   "m": "^glutenfreie mehlmischung",
+   "kcal": 345,
+   "p": 3,
+   "kh": 80,
+   "f": 1,
+   "ml": null,
+   "u": {
+    "el": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "gelierzucker",
+   "name": "Gelierzucker",
+   "m": "^gelierzucker",
+   "kcal": 395,
+   "p": 0,
+   "kh": 98,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "el": 12
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "whey-protein",
+   "name": "Whey-Protein",
+   "m": "whey|^flavor vanille|^chunky|^protein",
+   "kcal": 380,
+   "p": 78,
+   "kh": 6,
+   "f": 6,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3,
+    "stueck": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sahnesteif",
+   "name": "Sahnesteif",
+   "m": "sahnesteif|sahnefestiger|^kaesekuchenhilfe",
+   "kcal": 330,
+   "p": 0.5,
+   "kh": 82,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "pck": 8,
+    "el": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "mayonnaise-(vegan)",
+   "name": "Mayonnaise (vegan)",
+   "m": "^vegane mayonnaise",
+   "kcal": 600,
+   "p": 0.5,
+   "kh": 3,
+   "f": 65,
+   "ml": null,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "dill",
+   "name": "Dill",
+   "m": "^dill",
+   "kcal": 40,
+   "p": 3.7,
+   "kh": 5,
+   "f": 1,
+   "ml": null,
+   "u": {
+    "bund": 30,
+    "zweig": 2,
+    "stiel": 1,
+    "el": 3,
+    "tl": 1,
+    "handvoll": 10,
+    "stueck": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "zucker",
+   "name": "Zucker",
+   "m": "^zucker|^weisser zucker|^feinster zucker|^kristallzucker|^feinzucker|^streuzucker|^wuerfelzucker|^rohrohrzucker|^brauner rohrzucker|^kokosbluetenzucker|^kokoszucker|^hagelzucker|^prise zucker|^1 ½ tl zucker|^½ tl zucker",
+   "kcal": 400,
+   "p": 0,
+   "kh": 100,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "el": 12,
+    "tl": 4,
+    "prise": 0.5,
+    "stueck": 4
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "wasser",
+   "name": "Wasser",
+   "m": "(?<!rosen)wasser$|^wasser|^heisses wasser|^bis 3 el heisses|^eiswasser|^wasser mit kohlensaeure|^sprudelwasser|^kochendes wasser|^lauwarmes kartoffelwasser|^leitungswasser|^mineralwasser|^½ el wasser|^milch oder wasser",
+   "kcal": 0,
+   "p": 0,
+   "kh": 0,
+   "f": 0,
+   "ml": 1.0,
+   "u": {
+    "el": 15,
+    "tl": 5,
+    "stueck": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "backpulver",
+   "name": "Backpulver",
+   "m": "backpulver|^backnatron|^natron",
+   "kcal": 100,
+   "p": 0.1,
+   "kh": 25,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "tl": 3,
+    "pck": 15,
+    "el": 10,
+    "msp": 0.5,
+    "stueck": 15
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "salz",
+   "name": "Salz",
+   "m": "^salz|^meersalz|^jodsalz|^speisesalz|^fleur de sel|^meersalzflocken|^kaffeeloeffel salz|^gehaeufter tl salz|^kraeutersalz",
+   "kcal": 0,
+   "p": 0,
+   "kh": 0,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "tl": 6,
+    "prise": 0.4,
+    "el": 18,
+    "msp": 0.5,
+    "stueck": 0.4
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Eier",
+   "marke": "",
+   "id": "ei",
+   "name": "Ei (M)",
+   "m": "^ei$|^eier$|^ganze eier|^ganzes ei|^huehnerei|^eier\\b|^ei\\b|^bio.?eier|^ei\\ \\(m\\)$",
+   "kcal": 156,
+   "p": 13,
+   "kh": 1.1,
+   "f": 11.3,
+   "ml": null,
+   "u": {
+    "stueck": 55
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "Eigelbe",
+   "marke": "",
+   "id": "eigelb",
+   "name": "Eigelb",
+   "m": "^eigelb|^ganz frische eigelb",
+   "kcal": 348,
+   "p": 16.1,
+   "kh": 0.3,
+   "f": 32,
+   "ml": null,
+   "u": {
+    "stueck": 18,
+    "el": 15
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "Eiweiße",
+   "marke": "",
+   "id": "eiweiß",
+   "name": "Eiweiß",
+   "m": "^eiweiss|^eiklar|^1 ½ eiweiss|^½ eiweiss",
+   "kcal": 101,
+   "p": 23.3,
+   "kh": 1.5,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "stueck": 33,
+    "el": 15
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "speisestärke",
+   "name": "Speisestärke",
+   "m": "^speisestaerke|^staerke|^maisstaerke|^kartoffelstaerke|^puddingpulver|^xanthan|^gehaeufte el speisestaerke|^gehaeufter tl staerke",
+   "kcal": 340,
+   "p": 0.5,
+   "kh": 85,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sahne",
+   "name": "Sahne",
+   "m": "^sahne|^schlagsahne|^kochsahne|^suesse sahne|^geschlagene sahne|^konditorsahne|^bis 700 g konditorsahne|^pflanzliche sahne|^coco cuisine|^rahm|^fluessige sahne",
+   "kcal": 300,
+   "p": 2.2,
+   "kh": 3.2,
+   "f": 31,
+   "ml": 1.0,
+   "u": {
+    "el": 15,
+    "stueck": 15,
+    "becher": 200
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "honig",
+   "name": "Honig",
+   "m": "honig",
+   "kcal": 306,
+   "p": 0.4,
+   "kh": 75,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "el": 20,
+    "tl": 7
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Chilischoten",
+   "marke": "",
+   "id": "chilischote",
+   "name": "Chilischote",
+   "m": "^chili(?!oel)|^rote chili|^gruene chilischoten|^bird|^baskischer|^jalapen|^peperoni",
+   "kcal": 40,
+   "p": 2,
+   "kh": 6,
+   "f": 0.4,
+   "ml": null,
+   "u": {
+    "stueck": 10,
+    "tl": 2,
+    "prise": 0.3,
+    "el": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "zartbitterschokolade",
+   "name": "Zartbitterschokolade",
+   "m": "^zartbitter|^edelbitter|^tafel zartbitter|^dunkle schokolade|^bitterschokolade|^schokotropfen|^zartbitter-schokoraspel|^kuvertuere|^zartbitterkuvertuere|^zartbitter-kuvertuere|^dunkle kuvertuere",
+   "kcal": 540,
+   "p": 6,
+   "kh": 47,
+   "f": 33,
+   "ml": null,
+   "u": {
+    "stueck": 10,
+    "el": 10,
+    "becher": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "vollmilchschokolade",
+   "name": "Vollmilchschokolade",
+   "m": "^schokolade|^vollmilch|^milka|^tafel vollmilch|^tafel schokolade",
+   "kcal": 535,
+   "p": 7.3,
+   "kh": 55,
+   "f": 31.5,
+   "ml": null,
+   "u": {
+    "stueck": 10,
+    "el": 10
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kakaopulver",
+   "name": "Kakaopulver",
+   "m": "^kakao|^roher kakao|^backkakao",
+   "kcal": 355,
+   "p": 24,
+   "kh": 12,
+   "f": 12,
+   "ml": null,
+   "u": {
+    "el": 8,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "ingwer",
+   "name": "Ingwer",
+   "m": "ingwer",
+   "kcal": 80,
+   "p": 1.8,
+   "kh": 18,
+   "f": 0.8,
+   "ml": null,
+   "u": {
+    "stueck": 20,
+    "cm": 5,
+    "tl": 5,
+    "el": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "zimt",
+   "name": "Zimt",
+   "m": "^zimt|^bis 6 tl zimt|^bis 1 tl zimt|^zimtstange",
+   "kcal": 247,
+   "p": 4,
+   "kh": 55,
+   "f": 1.2,
+   "ml": null,
+   "u": {
+    "tl": 2.6,
+    "el": 7,
+    "prise": 0.3,
+    "msp": 0.3,
+    "stueck": 3,
+    "stange": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Nelken",
+   "marke": "",
+   "id": "nelke",
+   "name": "Nelke",
+   "m": "nelke",
+   "kcal": 274,
+   "p": 6,
+   "kh": 27,
+   "f": 13,
+   "ml": null,
+   "u": {
+    "prise": 0.2,
+    "msp": 0.2,
+    "stueck": 0.2,
+    "tl": 2
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "thymian",
+   "name": "Thymian",
+   "m": "thymian",
+   "kcal": 101,
+   "p": 5.6,
+   "kh": 14,
+   "f": 1.7,
+   "ml": null,
+   "u": {
+    "zweig": 1,
+    "tl": 1,
+    "el": 2,
+    "stueck": 1,
+    "stiel": 1,
+    "prise": 0.2
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "currypulver",
+   "name": "Currypulver",
+   "m": "currypulver|^curry$|^mittelscharfes curry",
+   "kcal": 325,
+   "p": 14,
+   "kh": 55,
+   "f": 14,
+   "ml": null,
+   "u": {
+    "tl": 2.5,
+    "el": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Mandeln (gemahlen)",
+   "marke": "",
+   "id": "mandel-(gemahlen)",
+   "name": "Mandel (gemahlen)",
+   "m": "^mandel \\(gemahlen\\)",
+   "kcal": 576,
+   "p": 21,
+   "kh": 5.5,
+   "f": 51,
+   "ml": null,
+   "u": {
+    "el": 8,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Mandeln (gehackt)",
+   "marke": "",
+   "id": "mandel-(gehackt)",
+   "name": "Mandel (gehackt)",
+   "m": "^mandel \\(gehackt\\)",
+   "kcal": 576,
+   "p": 21,
+   "kh": 5.5,
+   "f": 51,
+   "ml": null,
+   "u": {
+    "el": 8
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Mandeln (gehobelt)",
+   "marke": "",
+   "id": "mandel-(gehobelt)",
+   "name": "Mandel (gehobelt)",
+   "m": "^mandel \\(gehobelt\\)",
+   "kcal": 576,
+   "p": 21,
+   "kh": 5.5,
+   "f": 51,
+   "ml": null,
+   "u": {
+    "el": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Mandeln (gestiftet)",
+   "marke": "",
+   "id": "mandel-(gestiftet)",
+   "name": "Mandel (gestiftet)",
+   "m": "^mandel \\(gestiftet\\)",
+   "kcal": 576,
+   "p": 21,
+   "kh": 5.5,
+   "f": 51,
+   "ml": null,
+   "u": {
+    "el": 7
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Mandeln (ganz)",
+   "marke": "",
+   "id": "mandel-(ganz)",
+   "name": "Mandel (ganz)",
+   "m": "^mandel \\(ganz\\)|^mandeln$|^mandelkerne",
+   "kcal": 576,
+   "p": 21,
+   "kh": 5.5,
+   "f": 51,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "stueck": 1.2,
+    "handvoll": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Haselnüsse",
+   "marke": "",
+   "id": "haselnuss",
+   "name": "Haselnuss",
+   "m": "haselnuss|haselnuesse|^blanchierte haselnuss",
+   "kcal": 628,
+   "p": 14,
+   "kh": 10,
+   "f": 61,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "stueck": 1.2,
+    "handvoll": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Walnüsse",
+   "marke": "",
+   "id": "walnuss",
+   "name": "Walnuss",
+   "m": "^walnuss|^walnusshaelften",
+   "kcal": 654,
+   "p": 15,
+   "kh": 7,
+   "f": 65,
+   "ml": null,
+   "u": {
+    "el": 8,
+    "handvoll": 30,
+    "stueck": 4
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "nuss-(gemischt)",
+   "name": "Nuss (gemischt)",
+   "m": "^nuesse|^nusskernmischung",
+   "kcal": 620,
+   "p": 16,
+   "kh": 10,
+   "f": 56,
+   "ml": null,
+   "u": {
+    "handvoll": 30,
+    "el": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Champignons",
+   "marke": "",
+   "id": "champignon",
+   "name": "Champignon",
+   "m": "champignon",
+   "kcal": 22,
+   "p": 2.7,
+   "kh": 0.5,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "stueck": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "suppengemüse",
+   "name": "Suppengemüse",
+   "m": "suppengruen|suppengemuese",
+   "kcal": 35,
+   "p": 1.3,
+   "kh": 6,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "bund": 350
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "speck",
+   "name": "Speck",
+   "m": "speck|^bauernspeck",
+   "kcal": 400,
+   "p": 14,
+   "kh": 0.5,
+   "f": 38,
+   "ml": null,
+   "u": {
+    "scheibe": 20,
+    "stueck": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Kartoffeln",
+   "marke": "",
+   "id": "kartoffel",
+   "name": "Kartoffel",
+   "m": "kartoffeln|^(gewuerfelte |pell|baby-)?kartoffel|^kartoffelbrei|^pellkartoffeln",
+   "kcal": 71,
+   "p": 2,
+   "kh": 14.6,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 100,
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Mangos",
+   "marke": "",
+   "id": "mango",
+   "name": "Mango",
+   "m": "mango",
+   "kcal": 60,
+   "p": 0.5,
+   "kh": 13,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "stueck": 300
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Zwiebeln",
+   "marke": "",
+   "id": "zwiebel",
+   "name": "Zwiebel",
+   "m": "^(rote |gelbe |weisse |grosse |kleine |metzger)?zwiebel(n)?$|^gemuesezwiebel|^metzgerzwiebeln|^grosse zwiebel|^weisse zwiebel",
+   "kcal": 28,
+   "p": 1.2,
+   "kh": 4.9,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "stueck": 80,
+    "bund": 100
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "Paprika",
+   "marke": "",
+   "id": "paprika",
+   "name": "Paprika",
+   "m": "paprika(schote)?n?$|^grosse paprika|^rote paprika",
+   "kcal": 25,
+   "p": 1,
+   "kh": 4,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "stueck": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Tomaten",
+   "marke": "",
+   "id": "tomate",
+   "name": "Tomate",
+   "m": "tomaten?$|^weiche tomaten|^mittelgrosse tomaten",
+   "kcal": 18,
+   "p": 0.9,
+   "kh": 2.6,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 100
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Äpfel",
+   "marke": "",
+   "id": "apfel",
+   "name": "Apfel",
+   "m": "^aepfel|^apfel$|^kleine aepfel|^aepfel \\[",
+   "kcal": 52,
+   "p": 0.3,
+   "kh": 11.4,
+   "f": 0.4,
+   "ml": null,
+   "u": {
+    "stueck": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "Alnatura",
+   "id": "kokosöl",
+   "name": "Kokosöl",
+   "m": "kokosoel|kokosfett",
+   "kcal": 858,
+   "p": 0,
+   "kh": 0,
+   "f": 100,
+   "ml": 0.92,
+   "u": {
+    "el": 11,
+    "tl": 4
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "konfitüre",
+   "name": "Konfitüre",
+   "m": "konfituere|marmelade|^zitronen-ingwer",
+   "kcal": 250,
+   "p": 0.4,
+   "kh": 60,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "el": 20,
+    "tl": 7,
+    "stueck": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kokoschips",
+   "name": "Kokoschips",
+   "m": "^kokoschips",
+   "kcal": 600,
+   "p": 6,
+   "kh": 8,
+   "f": 60,
+   "ml": null,
+   "u": {
+    "el": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kraut-(getrocknet)",
+   "name": "Kraut (getrocknet)",
+   "m": "^getrocknete kraeuter|^getrockneter|^bouquet",
+   "kcal": 300,
+   "p": 12,
+   "kh": 50,
+   "f": 7,
+   "ml": null,
+   "u": {
+    "tl": 1
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "gemüsebrühepulver",
+   "name": "Gemüsebrühepulver",
+   "m": "gemuesebruehpulver|gemuesebruehe pulver",
+   "kcal": 250,
+   "p": 10,
+   "kh": 35,
+   "f": 8,
+   "ml": null,
+   "u": {
+    "tl": 3,
+    "el": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "petersilie",
+   "name": "Petersilie",
+   "m": "petersilie$|^glatte petersilie|^stiele petersilie|^handvoll petersilie|^petersilie|^bund petersilie",
+   "kcal": 50,
+   "p": 4.4,
+   "kh": 5,
+   "f": 0.9,
+   "ml": null,
+   "u": {
+    "bund": 30,
+    "zweig": 1.5,
+    "stiel": 1,
+    "el": 4,
+    "stueck": 30,
+    "handvoll": 10,
+    "tl": 1
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "knoblauch",
+   "name": "Knoblauch (frisch)",
+   "m": "^knoblauch(?!pulver|oel|gewuerz|granulat)|knoblauch(zehen|knolle)|^italienischer knoblauch|^kleine knoblauch|^knoblauch\\ \\(frisch\\)$",
+   "kcal": 141,
+   "p": 6.1,
+   "kh": 28.4,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 4,
+    "zehe": 4,
+    "knolle": 40
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "minze",
+   "name": "Minze",
+   "m": "minze",
+   "kcal": 44,
+   "p": 3.3,
+   "kh": 8,
+   "f": 0.7,
+   "ml": null,
+   "u": {
+    "handvoll": 10,
+    "el": 3,
+    "bund": 30,
+    "stueck": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "koriander",
+   "name": "Koriander",
+   "m": "koriander",
+   "kcal": 23,
+   "p": 2,
+   "kh": 3.7,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "bund": 30,
+    "zweig": 2,
+    "tl": 2,
+    "el": 4,
+    "stueck": 30,
+    "stängel": 2,
+    "stiel": 1
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "blumenkohl",
+   "name": "Blumenkohl",
+   "m": "blumenkohl",
+   "kcal": 25,
+   "p": 2.5,
+   "kh": 2.3,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "stueck": 600
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "brokkoli",
+   "name": "Brokkoli",
+   "m": "brokkoli|broccoli",
+   "kcal": 34,
+   "p": 2.8,
+   "kh": 2.7,
+   "f": 0.4,
+   "ml": null,
+   "u": {
+    "stueck": 500
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "zitronensaft",
+   "name": "Zitronensaft",
+   "m": "zitronensaft|limettensaft|^bis 2 el limettensaft|^limetten- oder|^saft von",
+   "kcal": 25,
+   "p": 0.4,
+   "kh": 2.5,
+   "f": 0.2,
+   "ml": 1.03,
+   "u": {
+    "el": 15,
+    "tl": 5,
+    "stueck": 40
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "schinkenwürfel",
+   "name": "Schinkenwürfel",
+   "m": "schinkenwuerfel|bacon|^bresaola",
+   "kcal": 250,
+   "p": 25,
+   "kh": 0.5,
+   "f": 16,
+   "ml": null,
+   "u": {
+    "scheibe": 20,
+    "stueck": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "olivenöl",
+   "name": "Olivenöl",
+   "m": "olivenoel|^knoblauchoel",
+   "kcal": 857,
+   "p": 0,
+   "kh": 0,
+   "f": 100,
+   "ml": 0.91,
+   "u": {
+    "el": 11,
+    "tl": 4,
+    "stueck": 11
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "Oh Aik Guan",
+   "id": "sesamöl",
+   "name": "Sesamöl",
+   "m": "^sesamoel|^geroestetes sesamoel",
+   "kcal": 896,
+   "p": 0,
+   "kh": 0,
+   "f": 100,
+   "ml": 0.92,
+   "u": {
+    "el": 11,
+    "tl": 4
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "Alnatura",
+   "id": "rapsöl",
+   "name": "Rapsöl",
+   "m": "rapsoel",
+   "kcal": 828,
+   "p": 0,
+   "kh": 0,
+   "f": 100,
+   "ml": 0.92,
+   "u": {
+    "el": 11,
+    "tl": 4
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "chiliöl",
+   "name": "Chiliöl",
+   "m": "^chilioel",
+   "kcal": 823,
+   "p": 0,
+   "kh": 0,
+   "f": 100,
+   "ml": 0.92,
+   "u": {
+    "el": 11,
+    "tl": 4
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "Adam",
+   "id": "kürbiskernöl",
+   "name": "Kürbiskernöl",
+   "m": "kuerbiskernoel",
+   "kcal": 828,
+   "p": 0,
+   "kh": 0,
+   "f": 100,
+   "ml": 0.92,
+   "u": {
+    "el": 11,
+    "tl": 4
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "erdnussöl",
+   "name": "Erdnussöl",
+   "m": "^erdnussoel",
+   "kcal": 819,
+   "p": 0,
+   "kh": 0,
+   "f": 100,
+   "ml": 0.92,
+   "u": {
+    "el": 11,
+    "tl": 4
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "ALDi Bio",
+   "id": "sonnenblumenöl",
+   "name": "Sonnenblumenöl",
+   "m": "sonnenblumenoel|^oel|neutrales|pflanzenoel|bratoel|speiseoel|essloeffel oel|traubenkernoel|^oel zum",
+   "kcal": 824,
+   "p": 0,
+   "kh": 0,
+   "f": 91.6,
+   "ml": 0.92,
+   "u": {
+    "el": 11,
+    "tl": 4,
+    "stueck": 11
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "weizenvollkornmehl",
+   "name": "Weizenvollkornmehl",
+   "m": "^weizenvollkornmehl",
+   "kcal": 330,
+   "p": 12,
+   "kh": 60,
+   "f": 2,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "weizenmehl-type-1050",
+   "name": "Weizenmehl Type 1050",
+   "m": "^weizenmehl type 1050|^weizenmehl typ 1050",
+   "kcal": 340,
+   "p": 11,
+   "kh": 69,
+   "f": 1.5,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "dinkelvollkornmehl",
+   "name": "Dinkelvollkornmehl",
+   "m": "^dinkelvollkornmehl",
+   "kcal": 330,
+   "p": 12,
+   "kh": 60,
+   "f": 2.5,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "roggenvollkornmehl",
+   "name": "Roggenvollkornmehl",
+   "m": "^roggenvollkorn",
+   "kcal": 320,
+   "p": 9,
+   "kh": 60,
+   "f": 1.7,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "roggenmehl-type-1150",
+   "name": "Roggenmehl Type 1150",
+   "m": "^roggenmehl",
+   "kcal": 335,
+   "p": 9,
+   "kh": 68,
+   "f": 1.2,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "hafermehl",
+   "name": "Hafermehl",
+   "m": "^hafermehl",
+   "kcal": 370,
+   "p": 13,
+   "kh": 60,
+   "f": 7,
+   "ml": null,
+   "u": {
+    "el": 8,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "weizengrieß",
+   "name": "Weizengrieß",
+   "m": "^weichweizengriess|^weizengriess|^griess$",
+   "kcal": 350,
+   "p": 11,
+   "kh": 70,
+   "f": 1,
+   "ml": null,
+   "u": {
+    "el": 12,
+    "tl": 4
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "dinkelgrieß",
+   "name": "Dinkelgrieß",
+   "m": "^dinkelgriess",
+   "kcal": 345,
+   "p": 12,
+   "kh": 67,
+   "f": 2,
+   "ml": null,
+   "u": {
+    "el": 12,
+    "tl": 4
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "hartweizengrieß",
+   "name": "Hartweizengrieß",
+   "m": "^hartweizengriess",
+   "kcal": 350,
+   "p": 12,
+   "kh": 70,
+   "f": 1.5,
+   "ml": null,
+   "u": {
+    "el": 12,
+    "tl": 4
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "weizenstärke",
+   "name": "Weizenstärke",
+   "m": "^weizenstaerke",
+   "kcal": 345,
+   "p": 0.5,
+   "kh": 85,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "pfeilwurzelstärke",
+   "name": "Pfeilwurzelstärke",
+   "m": "^pfeilwurzel",
+   "kcal": 340,
+   "p": 0.3,
+   "kh": 85,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "semmelbrösel",
+   "name": "Semmelbrösel",
+   "m": "^panko|^paniermehl|^weckmehl|^semmelbroesel|^frische weissbrotbroesel|^frisch geriebene|^5 el panko",
+   "kcal": 327,
+   "p": 12.3,
+   "kh": 65,
+   "f": 2.2,
+   "ml": null,
+   "u": {
+    "el": 9,
+    "tl": 3
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "weizenmehl-type-550",
+   "name": "Weizenmehl Type 550",
+   "m": "type 550|typ 550",
+   "kcal": 348,
+   "p": 11,
+   "kh": 71,
+   "f": 1,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "weizenmehl-type-550",
+   "mz": "",
+   "marke": "",
+   "id": "weizenmehl-type-405",
+   "name": "Weizenmehl Type 405",
+   "m": "^mehl$|^weizenmehl(?! type (550|1050|typ))|^weizenmehl$|type 405|typ 405|^mehl type|^mehl typ|^mehl\\b|^type 405|^weizenmehl type 405",
+   "kcal": 348,
+   "p": 10.5,
+   "kh": 72,
+   "f": 1,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3,
+    "stueck": 1
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "dinkelmehl-type-1050",
+   "name": "Dinkelmehl Type 1050",
+   "m": "^dinkelmehl (type|typ) 1050",
+   "kcal": 340,
+   "p": 12,
+   "kh": 66,
+   "f": 2.2,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "dinkelmehl-type-1050",
+   "mz": "",
+   "marke": "",
+   "id": "dinkelmehl-type-630",
+   "name": "Dinkelmehl Type 630",
+   "m": "^dinkelmehl",
+   "kcal": 348,
+   "p": 11,
+   "kh": 70,
+   "f": 2,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "bittermandelaroma",
+   "name": "Bittermandelaroma",
+   "m": "bittermandelaroma|^bittermandel",
+   "kcal": 100,
+   "p": 0,
+   "kh": 10,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "tropfen": 0.05,
+    "fl": 2,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "zitronenaroma",
+   "name": "Zitronenaroma",
+   "m": "zitronenaroma|^zitronen-aroma",
+   "kcal": 100,
+   "p": 0,
+   "kh": 10,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "tropfen": 0.05,
+    "fl": 2,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "vanillearoma",
+   "name": "Vanillearoma",
+   "m": "^vanille-?aroma|^vanillearoma|^butter-vanille",
+   "kcal": 100,
+   "p": 0,
+   "kh": 10,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "tropfen": 0.05,
+    "fl": 2,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "vanillepaste",
+   "name": "Vanillepaste",
+   "m": "^vanillepaste",
+   "kcal": 285,
+   "p": 0.5,
+   "kh": 65,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "tl": 6,
+    "msp": 0.6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rosenwasser",
+   "name": "Rosenwasser",
+   "m": "^rosenwasser",
+   "kcal": 2,
+   "p": 0,
+   "kh": 0.3,
+   "f": 0,
+   "ml": 1.0,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "Alnatura",
+   "id": "apfelessig",
+   "name": "Apfelessig",
+   "m": "apfelessig|obstessig|^apfel-essig",
+   "kcal": 17,
+   "p": 0.5,
+   "kh": 2,
+   "f": 0.5,
+   "ml": 1.01,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "himbeeressig",
+   "name": "Himbeeressig",
+   "m": "himbeeressig",
+   "kcal": 25,
+   "p": 0,
+   "kh": 5,
+   "f": 0,
+   "ml": 1.01,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sherryessig",
+   "name": "Sherryessig",
+   "m": "sherry-?essig",
+   "kcal": 20,
+   "p": 0,
+   "kh": 2,
+   "f": 0,
+   "ml": 1.01,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "reisessig",
+   "name": "Reisessig",
+   "m": "reisessig",
+   "kcal": 20,
+   "p": 0,
+   "kh": 3,
+   "f": 0,
+   "ml": 1.01,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "weißer-balsamico-essig",
+   "name": "Weißer Balsamico-Essig",
+   "m": "^weisser balsamico|^heller balsamico|^weisser aceto|balsamico bianco|^weisse balsamico|^essig \\(apfelessig oder weisser balsamico\\)",
+   "kcal": 75,
+   "p": 0.3,
+   "kh": 16,
+   "f": 0,
+   "ml": 1.1,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "balsamico-essig",
+   "name": "Balsamico-Essig",
+   "m": "balsamico|^aceto",
+   "kcal": 90,
+   "p": 0.5,
+   "kh": 17,
+   "f": 0,
+   "ml": 1.1,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "weißweinessig",
+   "name": "Weißweinessig",
+   "m": "^essig|^weinessig|^weissweinessig|^weissweinessig|^rotweinessig|^weinessig|^–1 el essig|^½–1 el essig|^½-1 el essig|essig$",
+   "kcal": 20,
+   "p": 0,
+   "kh": 0.5,
+   "f": 0,
+   "ml": 1.01,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "puderzucker",
+   "name": "Puderzucker",
+   "m": "^puderzucker",
+   "kcal": 400,
+   "p": 0,
+   "kh": 100,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "brauner-zucker",
+   "name": "Brauner Zucker",
+   "m": "^(brauner zucker|rohrzucker|rohzucker|muscovado.*|vollrohrzucker)",
+   "kcal": 395,
+   "p": 0.1,
+   "kh": 98,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "el": 12,
+    "tl": 4
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "vanillezucker",
+   "name": "Vanillezucker",
+   "m": "vanille.?zucker|vanillin.?zucker|bourbon.?vanille",
+   "kcal": 390,
+   "p": 0,
+   "kh": 97,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "pck": 8,
+    "el": 12,
+    "tl": 4,
+    "stueck": 8
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "butter",
+   "name": "Butter",
+   "m": "^(butter|kalte butter|weiche butter|zimmerwarme butter|etwas butter|butter\\b.*|streichfaehige butter|geschmolzene butter)$",
+   "kcal": 741,
+   "p": 0.7,
+   "kh": 0.6,
+   "f": 83,
+   "ml": null,
+   "u": {
+    "el": 12,
+    "tl": 4,
+    "stueck": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "butterschmalz",
+   "name": "Butterschmalz",
+   "m": "^butterschmalz",
+   "kcal": 898,
+   "p": 0.3,
+   "kh": 0,
+   "f": 99.5,
+   "ml": null,
+   "u": {
+    "el": 12,
+    "tl": 4
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "Weihenstephan",
+   "id": "milch",
+   "name": "Milch 1,5% (haltbar)",
+   "m": "^(milch|vollmilch|frische milch|kalte milch|lauwarme milch|milch \\(.*\\))$|^milch\\ 1,5%\\ \\(haltbar\\)$",
+   "kcal": 47,
+   "p": 3.5,
+   "kh": 4.9,
+   "f": 1.5,
+   "ml": 1.03,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "saure-sahne",
+   "name": "Saure Sahne",
+   "m": "^(saure sahne|schmand|sauerrahm)",
+   "kcal": 190,
+   "p": 3,
+   "kh": 3.5,
+   "f": 18,
+   "ml": 1.0,
+   "u": {
+    "el": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "crème-fraîche",
+   "name": "Crème fraîche",
+   "m": "^creme fraiche|^cr.me fra",
+   "kcal": 300,
+   "p": 2.3,
+   "kh": 3.5,
+   "f": 31,
+   "ml": null,
+   "u": {
+    "el": 25,
+    "becher": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "Rama Cremefine / Cuisine",
+   "id": "crème-légère",
+   "name": "Crème légère",
+   "m": "^cremefine|cr.me l.g.re|^rama|^creme legere",
+   "kcal": 160,
+   "p": 2.4,
+   "kh": 4,
+   "f": 15,
+   "ml": 1.0,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "joghurt",
+   "name": "Joghurt",
+   "m": "^(joghurt|naturjoghurt|griechischer joghurt|joghurt natur|joghurt \\(.*\\))$",
+   "kcal": 66,
+   "p": 3.5,
+   "kh": 4.7,
+   "f": 3.8,
+   "ml": 1.03,
+   "u": {
+    "el": 15,
+    "becher": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "skyr",
+   "name": "Skyr",
+   "m": "^skyr",
+   "kcal": 63,
+   "p": 11,
+   "kh": 4,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "el": 20,
+    "becher": 450
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "magerquark",
+   "name": "Magerquark",
+   "m": "^magerquark",
+   "kcal": 67,
+   "p": 13.5,
+   "kh": 4,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "el": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "Topfen",
+   "id": "quark",
+   "name": "Quark 20%",
+   "m": "^(quark|speisequark|quark \\(.*\\))$|^quark\\ 20%$",
+   "kcal": 120,
+   "p": 11,
+   "kh": 3.5,
+   "f": 7,
+   "ml": null,
+   "u": {
+    "el": 20
+   },
+   "status": "vorschlag",
+   "ok": false
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "frischkäse",
+   "name": "Frischkäse",
+   "m": "^(frischkaese|doppelrahmfrischkaese|philadelphia)",
+   "kcal": 250,
+   "p": 6,
+   "kh": 3,
+   "f": 23,
+   "ml": null,
+   "u": {
+    "el": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "mascarpone",
+   "name": "Mascarpone",
+   "m": "^mascarpone",
+   "kcal": 405,
+   "p": 4.8,
+   "kh": 3.5,
+   "f": 41,
+   "ml": null,
+   "u": {
+    "el": 25
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "parmesan",
+   "name": "Parmesan",
+   "m": "^(parmesan|parmigiano.*|gerieben.* parmesan)",
+   "kcal": 392,
+   "p": 36,
+   "kh": 0,
+   "f": 28,
+   "ml": null,
+   "u": {
+    "el": 8,
+    "stueck": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Zitronen",
+   "marke": "",
+   "id": "zitrone",
+   "name": "Zitrone",
+   "m": "^(zitrone|zitronen|bio zitrone|bio zitronen|zitrone \\(.*\\))$",
+   "kcal": 27,
+   "p": 0.6,
+   "kh": 3,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "stueck": 60
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Limetten",
+   "marke": "",
+   "id": "limette",
+   "name": "Limette",
+   "m": "^(limette|limetten)$",
+   "kcal": 30,
+   "p": 0.7,
+   "kh": 2,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Orangen",
+   "marke": "",
+   "id": "orange",
+   "name": "Orange",
+   "m": "^(orange|orangen)$",
+   "kcal": 47,
+   "p": 1,
+   "kh": 8.3,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "hefe",
+   "name": "Hefe",
+   "m": "^(hefe|frischhefe|frische hefe|backhefe|hefe \\(.*\\)|trockenhefe)",
+   "kcal": 105,
+   "p": 12,
+   "kh": 3,
+   "f": 1.7,
+   "ml": null,
+   "u": {
+    "wuerfel": 42,
+    "pck": 7,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "pfeffer",
+   "name": "Pfeffer",
+   "m": "^(pfeffer|schwarzer pfeffer|frisch gemahlener pfeffer|pfeffer\\b.*|schwarzer pfeffer\\b.*|weisser pfeffer.*|pfeffer, .*)$",
+   "kcal": 251,
+   "p": 10,
+   "kh": 64,
+   "f": 3,
+   "ml": null,
+   "u": {
+    "tl": 2.5,
+    "prise": 0.3,
+    "el": 7
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "paprikapulver",
+   "name": "Paprikapulver",
+   "m": "^(paprikapulver|paprika edelsuess|edelsuesses paprikapulver|paprika geraeuchert|geraeuchertes paprikapulver|raeucherpaprika|paprikapulver edelsuess)",
+   "kcal": 282,
+   "p": 14,
+   "kh": 34,
+   "f": 13,
+   "ml": null,
+   "u": {
+    "tl": 2.5,
+    "el": 7,
+    "prise": 0.3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "chiliflocken",
+   "name": "Chiliflocken",
+   "m": "^(chiliflocken|chilipulver|cayennepfeffer|chili flocken)",
+   "kcal": 282,
+   "p": 12,
+   "kh": 50,
+   "f": 14,
+   "ml": null,
+   "u": {
+    "tl": 2,
+    "prise": 0.3,
+    "el": 6,
+    "stueck": 2
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kreuzkümmel",
+   "name": "Kreuzkümmel",
+   "m": "^(kreuzkuemmel|kreuzkuemmel \\(.*\\)|kumin|cumin)",
+   "kcal": 375,
+   "p": 18,
+   "kh": 44,
+   "f": 22,
+   "ml": null,
+   "u": {
+    "tl": 2,
+    "prise": 0.3,
+    "el": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kardamom",
+   "name": "Kardamom",
+   "m": "^kardamom",
+   "kcal": 311,
+   "p": 11,
+   "kh": 68,
+   "f": 7,
+   "ml": null,
+   "u": {
+    "tl": 2,
+    "prise": 0.3,
+    "msp": 0.3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "muskatnuss",
+   "name": "Muskatnuss",
+   "m": "^muskat",
+   "kcal": 525,
+   "p": 5.8,
+   "kh": 49,
+   "f": 36,
+   "ml": null,
+   "u": {
+    "prise": 0.3,
+    "stueck": 5,
+    "tl": 2.5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Lorbeerblätter",
+   "marke": "",
+   "id": "lorbeerblatt",
+   "name": "Lorbeerblatt",
+   "m": "^lorbeer",
+   "kcal": 313,
+   "p": 7.6,
+   "kh": 48,
+   "f": 8.4,
+   "ml": null,
+   "u": {
+    "stueck": 0.3,
+    "blatt": 0.3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Schalotten",
+   "marke": "",
+   "id": "schalotte",
+   "name": "Schalotte",
+   "m": "^(schalotte|schalotten)$",
+   "kcal": 72,
+   "p": 2.5,
+   "kh": 16,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 25
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Frühlingszwiebeln",
+   "marke": "",
+   "id": "frühlingszwiebel",
+   "name": "Frühlingszwiebel",
+   "m": "^fruehlingszwiebel|^lauchzwiebel",
+   "kcal": 24,
+   "p": 1.5,
+   "kh": 3.5,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "stueck": 15,
+    "bund": 100,
+    "stange": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Karotten",
+   "marke": "",
+   "id": "karotte",
+   "name": "Karotte",
+   "m": "^(karotte|karotten|moehre|moehren|mohrruebe|mohrrueben)$",
+   "kcal": 35,
+   "p": 0.9,
+   "kh": 7,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 70,
+    "bund": 400
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "lauch",
+   "name": "Lauch",
+   "m": "^(lauch|porree)",
+   "kcal": 29,
+   "p": 2.1,
+   "kh": 3.3,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "stange": 150,
+    "stueck": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "tomatenmark",
+   "name": "Tomatenmark",
+   "m": "^tomatenmark",
+   "kcal": 80,
+   "p": 4.5,
+   "kh": 12,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rucola",
+   "name": "Rucola",
+   "m": "^rucola",
+   "kcal": 27,
+   "p": 2.6,
+   "kh": 2.1,
+   "f": 0.7,
+   "ml": null,
+   "u": {
+    "bund": 50,
+    "handvoll": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "schnittlauch",
+   "name": "Schnittlauch",
+   "m": "^schnittlauch",
+   "kcal": 28,
+   "p": 3,
+   "kh": 1,
+   "f": 0.7,
+   "ml": null,
+   "u": {
+    "bund": 20,
+    "el": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "majoran",
+   "name": "Majoran",
+   "m": "^majoran",
+   "kcal": 271,
+   "p": 12,
+   "kh": 42,
+   "f": 7,
+   "ml": null,
+   "u": {
+    "tl": 1,
+    "el": 3,
+    "stiel": 1
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Erdbeeren",
+   "marke": "",
+   "id": "erdbeere",
+   "name": "Erdbeere",
+   "m": "^erdbeer",
+   "kcal": 32,
+   "p": 0.7,
+   "kh": 5.5,
+   "f": 0.4,
+   "ml": null,
+   "u": {},
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Himbeeren",
+   "marke": "",
+   "id": "himbeere",
+   "name": "Himbeere",
+   "m": "^himbeer",
+   "kcal": 36,
+   "p": 1.3,
+   "kh": 4.8,
+   "f": 0.3,
+   "ml": null,
+   "u": {},
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Datteln",
+   "marke": "",
+   "id": "dattel",
+   "name": "Dattel",
+   "m": "^dattel",
+   "kcal": 280,
+   "p": 2.5,
+   "kh": 65,
+   "f": 0.4,
+   "ml": null,
+   "u": {
+    "stueck": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Cashewkerne",
+   "marke": "",
+   "id": "cashewkern",
+   "name": "Cashewkern",
+   "m": "^cashew",
+   "kcal": 553,
+   "p": 18,
+   "kh": 30,
+   "f": 44,
+   "ml": null,
+   "u": {
+    "stueck": 1.5,
+    "handvoll": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "kokosflocken",
+   "name": "Kokosflocken",
+   "m": "^kokos(flocken|raspel|raspeln)",
+   "kcal": 640,
+   "p": 6,
+   "kh": 6,
+   "f": 62,
+   "ml": null,
+   "u": {
+    "el": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "REWE",
+   "id": "kokosmilch",
+   "name": "Kokosmilch",
+   "m": "^kokosmilch",
+   "kcal": 183,
+   "p": 1.5,
+   "kh": 3.1,
+   "f": 18,
+   "ml": 1,
+   "u": {
+    "dose": 400,
+    "el": 15
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "haferflocken",
+   "name": "Haferflocken",
+   "m": "haferflocken|^hafergruetze",
+   "kcal": 372,
+   "p": 13.5,
+   "kh": 59,
+   "f": 7,
+   "ml": null,
+   "u": {
+    "el": 8
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "altes-brot",
+   "name": "Altes Brot",
+   "m": "^(altes brot|weissbrot|toastbrot|broetchen|brot)$",
+   "kcal": 250,
+   "p": 8,
+   "kh": 48,
+   "f": 1.5,
+   "ml": null,
+   "u": {
+    "scheibe": 30,
+    "stueck": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "gelatine",
+   "name": "Gelatine",
+   "m": "^gelatine",
+   "kcal": 350,
+   "p": 86,
+   "kh": 0,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "blatt": 2
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Vanilleschoten",
+   "marke": "",
+   "id": "vanilleschote",
+   "name": "Vanilleschote",
+   "m": "^vanilleschote",
+   "kcal": 290,
+   "p": 0,
+   "kh": 13,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "stueck": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "vanillepuddingpulver",
+   "name": "Vanillepuddingpulver",
+   "m": "^vanillepuddingpulver|^puddingpulver",
+   "kcal": 350,
+   "p": 0.1,
+   "kh": 87,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "pck": 37,
+    "el": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "ahornsirup",
+   "name": "Ahornsirup",
+   "m": "^ahornsirup",
+   "kcal": 270,
+   "p": 0.4,
+   "kh": 67,
+   "f": 0.5,
+   "ml": 1.33,
+   "u": {
+    "el": 20,
+    "tl": 7
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sojasauce",
+   "name": "Sojasauce",
+   "m": "^(sojasauce|sojasosse|soja sauce|helle sojasauce|dunkle sojasauce|tamari)",
+   "kcal": 60,
+   "p": 8,
+   "kh": 5,
+   "f": 0,
+   "ml": 1.15,
+   "u": {
+    "el": 17,
+    "tl": 6
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "Bautz'ner",
+   "id": "senf",
+   "name": "Senf, mittelscharf",
+   "m": "^(senf|mittelscharfer senf|dijon-senf|dijonsenf|koerniger senf|scharfer senf)|^senf,\\ mittelscharf$",
+   "kcal": 108,
+   "p": 6.1,
+   "kh": 2.2,
+   "f": 6.7,
+   "ml": null,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "weißwein",
+   "name": "Weißwein",
+   "m": "^(weisswein|trockener weisswein|weisswein \\(.*\\))$",
+   "kcal": 70,
+   "p": 0.1,
+   "kh": 0.2,
+   "f": 0,
+   "ml": 0.99,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rotwein",
+   "name": "Rotwein",
+   "m": "^(rotwein|trockener rotwein)",
+   "kcal": 68,
+   "p": 0.1,
+   "kh": 0.2,
+   "f": 0,
+   "ml": 0.99,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "apfelsaft",
+   "name": "Apfelsaft",
+   "m": "^apfelsaft",
+   "kcal": 46,
+   "p": 0.1,
+   "kh": 11,
+   "f": 0.1,
+   "ml": 1.04,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "gemüsebrühe",
+   "name": "Gemüsebrühe",
+   "m": "^(gemuesebruehe|gemuesebruehe \\(.*\\)|bruehe|hühnerbrühe|huehnerbruehe|gemuesefond)$",
+   "kcal": 4,
+   "p": 0.2,
+   "kh": 0.5,
+   "f": 0.1,
+   "ml": 1.0,
+   "u": {
+    "tl": 3,
+    "el": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rinderfond",
+   "name": "Rinderfond",
+   "m": "^(rinderfond|rinderbruehe|fond|bratenfond|kalbsfond)",
+   "kcal": 8,
+   "p": 1,
+   "kh": 0.5,
+   "f": 0.2,
+   "ml": 1.0,
+   "u": {
+    "el": 15
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Hähnchenbrustfilets",
+   "marke": "",
+   "id": "hähnchenbrustfilet",
+   "name": "Hähnchenbrustfilet",
+   "m": "^(haehnchenbrustfilet|haehnchenbrust|haehnchenbrustfilets|huehnerbrust)",
+   "kcal": 106,
+   "p": 23,
+   "kh": 0,
+   "f": 1.2,
+   "ml": null,
+   "u": {
+    "stueck": 150
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "Metzger",
+   "id": "gemischtes-hack",
+   "name": "Rinderhack",
+   "m": "^(gemischtes hack|hackfleisch|hack|rinderhack|rinderhackfleisch|rindergehacktes|hackfleisch gemischt|schweinehack|tatar)|^rinderhack$",
+   "kcal": 207,
+   "p": 14,
+   "kh": 0.1,
+   "f": 20.5,
+   "ml": null,
+   "u": {},
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "margarine",
+   "name": "Margarine",
+   "m": "^(vegane )?margarine|^vegane butter|^pflanzenmargarine",
+   "kcal": 720,
+   "p": 0.2,
+   "kh": 0.4,
+   "f": 80,
+   "ml": null,
+   "u": {
+    "el": 12,
+    "tl": 4
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Pfefferkörner",
+   "marke": "",
+   "id": "pfefferkorn",
+   "name": "Pfefferkorn",
+   "m": "pfefferkoerner|^wacholder|^piment|^gruener pfeffer",
+   "kcal": 255,
+   "p": 10,
+   "kh": 64,
+   "f": 3,
+   "ml": null,
+   "u": {
+    "tl": 3,
+    "prise": 0.3,
+    "stueck": 0.1,
+    "el": 8
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "oregano",
+   "name": "Oregano",
+   "m": "oregano|^bergoregano",
+   "kcal": 306,
+   "p": 11,
+   "kh": 49,
+   "f": 10,
+   "ml": null,
+   "u": {
+    "tl": 1,
+    "el": 3,
+    "stueck": 1
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Knollensellerie",
+   "marke": "",
+   "id": "knollensellerie",
+   "name": "Knollensellerie",
+   "m": "^(knollen)?sellerie(knolle)?$|^kleine sellerieknolle|^selleriekn",
+   "kcal": 42,
+   "p": 1.6,
+   "kh": 2.3,
+   "f": 0.3,
+   "ml": null,
+   "u": {
+    "stueck": 400
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "staudensellerie",
+   "name": "Staudensellerie",
+   "m": "^(stangen )?staudensellerie|^stange sellerie",
+   "kcal": 16,
+   "p": 0.9,
+   "kh": 2,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 60,
+    "stange": 60
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Pfifferlinge",
+   "marke": "",
+   "id": "pfifferling",
+   "name": "Pfifferling",
+   "m": "^pfifferling",
+   "kcal": 11,
+   "p": 1.5,
+   "kh": 0.2,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "handvoll": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "marzipanrohmasse",
+   "name": "Marzipanrohmasse",
+   "m": "^marzipan",
+   "kcal": 480,
+   "p": 9,
+   "kh": 48,
+   "f": 28,
+   "ml": null,
+   "u": {
+    "el": 20,
+    "stueck": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "agavendicksaft",
+   "name": "Agavendicksaft",
+   "m": "^agave|^reissirup|^brauner reissirup|^karamellsirup",
+   "kcal": 304,
+   "p": 0.1,
+   "kh": 76,
+   "f": 0.5,
+   "ml": 1.35,
+   "u": {
+    "el": 20,
+    "tl": 7
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "Zuckerschoten",
+   "marke": "",
+   "id": "zuckerschote",
+   "name": "Zuckerschote",
+   "m": "^zuckerschote|^gruene schaelerbsen|^erbsen|^tk-erbsen|^gruene ungeschaelte",
+   "kcal": 42,
+   "p": 3,
+   "kh": 5,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "handvoll": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Rosinen",
+   "marke": "",
+   "id": "rosine",
+   "name": "Rosine",
+   "m": "^rosinen|^sultaninen|^korinthen",
+   "kcal": 300,
+   "p": 2.5,
+   "kh": 68,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "el": 12,
+    "handvoll": 40
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "tahini",
+   "name": "Tahini",
+   "m": "^tahin|^helles tahini",
+   "kcal": 595,
+   "p": 17,
+   "kh": 1,
+   "f": 54,
+   "ml": null,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Medjool-Datteln",
+   "marke": "",
+   "id": "medjool-dattel",
+   "name": "Medjool-Dattel",
+   "m": "^medjool",
+   "kcal": 277,
+   "p": 1.8,
+   "kh": 75,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 24
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "leinsamen",
+   "name": "Leinsamen",
+   "m": "^leinsamen|^flohsamen|^chia",
+   "kcal": 480,
+   "p": 20,
+   "kh": 2,
+   "f": 40,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "tl": 3
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "ziegenfrischkäse",
+   "name": "Ziegenfrischkäse",
+   "m": "^ziegenfrischkaese|^ziegenkaese",
+   "kcal": 280,
+   "p": 17,
+   "kh": 1,
+   "f": 23,
+   "ml": null,
+   "u": {
+    "stueck": 50,
+    "el": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Tortenguss",
+   "marke": "",
+   "id": "tortenguss",
+   "name": "Tortenguss",
+   "m": "tortenguss",
+   "kcal": 320,
+   "p": 0,
+   "kh": 80,
+   "f": 0,
+   "ml": null,
+   "u": {
+    "pck": 12
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "rhabarber",
+   "name": "Rhabarber",
+   "m": "^rhabarber",
+   "kcal": 13,
+   "p": 0.6,
+   "kh": 1.4,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stange": 60
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "hüttenkäse",
+   "name": "Hüttenkäse",
+   "m": "^huettenkaese",
+   "kcal": 98,
+   "p": 12,
+   "kh": 2.7,
+   "f": 4.3,
+   "ml": null,
+   "u": {
+    "el": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "blätterteig",
+   "name": "Blätterteig",
+   "m": "^blaetterteig",
+   "kcal": 440,
+   "p": 6,
+   "kh": 38,
+   "f": 29,
+   "ml": null,
+   "u": {
+    "stueck": 275,
+    "pck": 275,
+    "scheibe": 45
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "knoblauchpulver",
+   "name": "Knoblauchpulver",
+   "m": "^knoblauchpulver|^knoblauchgranulat|^zwiebelgranulat|^knoblauchgewuerz",
+   "kcal": 330,
+   "p": 17,
+   "kh": 63,
+   "f": 0.7,
+   "ml": null,
+   "u": {
+    "tl": 3,
+    "el": 9
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "spinat",
+   "name": "Spinat",
+   "m": "spinat",
+   "kcal": 23,
+   "p": 2.9,
+   "kh": 0.6,
+   "f": 0.4,
+   "ml": null,
+   "u": {
+    "handvoll": 30,
+    "stueck": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Rote Bete",
+   "marke": "",
+   "id": "rote-bete",
+   "name": "Rote Bete",
+   "m": "^rote bete|^rote beete|^bete$",
+   "kcal": 43,
+   "p": 1.6,
+   "kh": 8.8,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 100,
+    "glas": 400
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Süßkartoffeln",
+   "marke": "",
+   "id": "süßkartoffel",
+   "name": "Süßkartoffel",
+   "m": "^suesskartoffel",
+   "kcal": 86,
+   "p": 1.6,
+   "kh": 20,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 250
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "sauerteig",
+   "name": "Sauerteig",
+   "m": "sauerteig",
+   "kcal": 150,
+   "p": 4,
+   "kh": 30,
+   "f": 0.5,
+   "ml": null,
+   "u": {
+    "el": 20
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Granatäpfel",
+   "marke": "",
+   "id": "granatapfel",
+   "name": "Granatapfel",
+   "m": "^granatapfel",
+   "kcal": 83,
+   "p": 1.7,
+   "kh": 19,
+   "f": 1.2,
+   "ml": null,
+   "u": {
+    "stueck": 250,
+    "el": 10
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "mayonnaise",
+   "name": "Mayonnaise",
+   "m": "mayonnaise",
+   "kcal": 680,
+   "p": 1,
+   "kh": 2,
+   "f": 75,
+   "ml": null,
+   "u": {
+    "el": 15,
+    "tl": 5
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "buttermilch",
+   "name": "Buttermilch",
+   "m": "^buttermilch|^milch oder wasser",
+   "kcal": 37,
+   "p": 3,
+   "kh": 4.3,
+   "f": 0.4,
+   "ml": 1.03,
+   "u": {
+    "el": 15
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "Bananen",
+   "marke": "",
+   "id": "banane",
+   "name": "Banane",
+   "m": "^banane",
+   "kcal": 93,
+   "p": 1,
+   "kh": 20,
+   "f": 0.2,
+   "ml": null,
+   "u": {
+    "stueck": 120
+   },
+   "status": "geprüft",
+   "ok": true
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "vollkornbrot",
+   "name": "Vollkornbrot",
+   "m": "^vollkornbrot|^roggenmischbrot|^scheibe roggen|^scheiben vollkornbrot|^krustenbrot|^schnittfestes weissbrot|^scheiben toast|^semmelwuerfel|^schnittfeste laugenbrezen",
+   "kcal": 230,
+   "p": 7,
+   "kh": 42,
+   "f": 1.5,
+   "ml": null,
+   "u": {
+    "scheibe": 45,
+    "stueck": 45
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Erdnüsse",
+   "marke": "",
+   "id": "erdnuss",
+   "name": "Erdnuss",
+   "m": "^erdnuss|^erdnuesse",
+   "kcal": 600,
+   "p": 26,
+   "kh": 9,
+   "f": 50,
+   "ml": null,
+   "u": {
+    "el": 10,
+    "handvoll": 30
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Gurken",
+   "marke": "",
+   "id": "gurke",
+   "name": "Gurke",
+   "m": "^gurke|^gewuerzgurken|^cornichons",
+   "kcal": 12,
+   "p": 0.6,
+   "kh": 1.8,
+   "f": 0.1,
+   "ml": null,
+   "u": {
+    "stueck": 300
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "Würstchen",
+   "marke": "",
+   "id": "würstchen",
+   "name": "Würstchen",
+   "m": "wuerstchen|^kabanossi|^fleischwurst|^ring fleischwurst|^paar wuerstchen",
+   "kcal": 270,
+   "p": 12,
+   "kh": 2,
+   "f": 24,
+   "ml": null,
+   "u": {
+    "stueck": 50
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "mozzarella",
+   "name": "Mozzarella",
+   "m": "mozzarella|^burrata",
+   "kcal": 240,
+   "p": 18,
+   "kh": 1,
+   "f": 18,
+   "ml": null,
+   "u": {
+    "stueck": 125
+   },
+   "status": "vorschlag"
+  },
+  {
+   "brot": "",
+   "mz": "",
+   "marke": "",
+   "id": "tofu",
+   "name": "Tofu",
+   "m": "tofu",
+   "kcal": 120,
+   "p": 13,
+   "kh": 2,
+   "f": 7,
+   "ml": null,
+   "u": {
+    "stueck": 200
+   },
+   "status": "vorschlag"
+  }
+ ]
+}
